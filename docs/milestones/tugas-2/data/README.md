@@ -1,0 +1,4 @@
+# Sumber data
+PIHPS Nasional — Bank Indonesia: https://www.bi.go.id/hargapangan/TabelHarga/PasarTradisionalDaerah
+Filter: Pasar Tradisional; Jawa Barat; semua kabupaten/kota dan pasar; minyak goreng; Laporan Bulanan; 01/01/2025–31/12/2025.
+Snapshot lokal: `Tabel Harga Berdasarkan Daerah (1).xlsx`, SHA-256 `2a49c7f861e967eb44fff917b24d70f8f4e338f68261d119c54178c718d4a313`. Pemeriksaan portal pada Tugas 1: 6 September 2026; nama file lokal berbeda dari catatan Tugas 1, kesamaan seluruh nilai dengan file awal belum dikonfirmasi. Versi resmi tidak dicantumkan. Tidak ada lisensi redistribusi eksplisit yang terkonfirmasi. Unduh sendiri dari portal atau gunakan snapshot lokal yang sah, jangan mengunggah data mentah/terolah tanpa izin. Hasil transformasi lokal: `data/processed/harga_minyak.csv` (36 observasi), SHA-256 `ec79d2940448feee3261b6e9e226fd7d20723a2619a47051dd37d4b2950a0c5f` pada lingkungan pengujian.

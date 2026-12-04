@@ -1,0 +1,5 @@
+# Data dan Persiapan Data
+
+Penelitian menggunakan laporan bulanan harga minyak goreng pasar tradisional PIHPS Nasional untuk Provinsi Jawa Barat selama Januari–Desember 2025. Data terdiri dari tiga kategori, yaitu minyak goreng curah, kemasan bermerk 1, dan kemasan bermerk 2. Satu baris ringkasan dipisahkan dari analisis. Unit analisis adalah kategori–bulan, sehingga terdapat 36 observasi utama.
+
+Data awal berbentuk wide, dengan harga dan label tanggal berupa teks. Harga dikonversi menjadi bilangan rupiah per liter dan tanggal dinormalisasi. Transformasi menghasilkan empat atribut: Tanggal, Bulan, Kategori_Minyak, Harga. Pemeriksaan menghasilkan 36 kunci kategori–bulan unik tanpa nilai kosong. Satu outlier IQR pada kemasan bermerk 1 dipertahankan karena tidak ada bukti kesalahan pencatatan. Statistik deskriptif serta grafik digunakan untuk membandingkan tingkat harga, variasi, dan perubahan antarbulan. Izin redistribusi data belum terkonfirmasi sehingga raw dan processed dipertahankan secara lokal.
